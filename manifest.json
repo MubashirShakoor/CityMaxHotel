@@ -1,0 +1,15 @@
+{
+  "name": "Citymax Hotel Islamabad",
+  "short_name": "Citymax",
+  "description": "Citymax Hotel — steps from Skyways Bus Terminal, Faizabad, Islamabad. Call direct to book.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0E2439",
+  "theme_color": "#0E2439",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
